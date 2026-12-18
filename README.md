@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="banner.jpg" width="100%" alt="HalffluxArts Banner">
-</p>
+![HalffluxArts Banner](./HalffluxArts_GitHub_Banner.jpg)
 
 <div align="center">
 
