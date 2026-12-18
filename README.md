@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="banner.jpg" width="100%" alt="HalffluxArts Banner">
+</p>
 
 <div align="center">
 
