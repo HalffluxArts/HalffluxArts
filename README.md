@@ -9,8 +9,8 @@
 **Creating worlds beyond imagination.**
 
 [![Studio](https://img.shields.io/badge/Studio-HalffluxArts-8B5CF6?style=for-the-badge)](https://github.com/HalffluxArts)
-[![Engine](https://img.shields.io/badge/Engine-Godot%204-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white)](https://godotengine.org/)
-[![Platform](https://img.shields.io/badge/Platform-PC-00D9FF?style=for-the-badge)](https://github.com/HalffluxArts)
+[![Engine](https://img.shields.io/badge/Engine-Godot%204.8-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white)](https://godotengine.org/)
+[![Platform](https://img.shields.io/badge/Platform-Windows%20PC-00D9FF?style=for-the-badge)](https://github.com/HalffluxArts)
 
 </div>
 
@@ -38,23 +38,24 @@ Mit Leidenschaft, Kreativität und Liebe zum Detail entwickeln wir unsere eigene
 
 ## 🚀 Current Project
 
-### TINY TO TITAN
+### SHADOW FRONTIER
 
-**From Nothing to Everything.**
+**Explore the unknown. Survive the frontier.**
 
-An upcoming first-person incremental game currently in development.
+A futuristic open-world shooter in development, focused on an immersive world, tactical gameplay and realistic environments.
 
-- 🎮 Genre: First-Person / Incremental / Simulator
-- ⚙️ Engine: Godot 4
-- 💻 Platform: PC / Steam (planned)
+- 🎮 Genre: Open-World / Tactical Shooter
+- ⚙️ Engine: Godot 4.8
+- 💻 Platform: Windows PC
 - 🌍 Languages: German / English
+- 👤 Game Modes: Singleplayer; Co-op and Multiplayer planned
 - 🚧 Status: In Development
 
 ---
 
 ## 🛠️ Technologies
 
-- Godot Engine 4
+- Godot Engine 4.8
 - GDScript
 - Git & GitHub
 - 3D Game Development
