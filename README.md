@@ -1,4 +1,4 @@
-![HalffluxArts Banner](./HalffluxArts_GitHub_Banner.jpg)
+![HalffluxArts Studio Banner](./HalffluxArts_Studio_Banner.svg)
 
 <div align="center">
 
