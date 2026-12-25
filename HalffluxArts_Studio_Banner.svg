@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="500" viewBox="0 0 1600 500">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050817"/><stop offset=".52" stop-color="#10102d"/><stop offset="1" stop-color="#050817"/></linearGradient>
+  <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00eaff"/><stop offset=".52" stop-color="#6478ff"/><stop offset="1" stop-color="#c34cff"/></linearGradient>
+  <radialGradient id="planet"><stop stop-color="#3b4e9d"/><stop offset=".7" stop-color="#171c4a"/><stop offset="1" stop-color="#080b20"/></radialGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1600" height="500" fill="url(#bg)"/>
+<g opacity=".28" fill="none" stroke="url(#neon)"><path d="M0 90H370L430 30H650"/><path d="M1600 390H1250L1190 450H980"/><path d="M0 420H250L300 370H420"/><path d="M1600 70H1430L1380 120H1280"/></g>
+<g opacity=".18" stroke="#7186ff" fill="none"><path d="M0 150L420 500M170 0L610 500M1600 130L1180 500M1450 0L1000 500"/><path d="M0 330H1600M0 350H1600"/></g>
+<circle cx="1280" cy="235" r="180" fill="url(#planet)" stroke="#5368d8" stroke-opacity=".6" stroke-width="2"/>
+<path d="M1095 265Q1280 165 1465 265" fill="none" stroke="url(#neon)" stroke-width="7" filter="url(#glow)" opacity=".9"/>
+<path d="M1140 345L1190 260L1230 315L1280 205L1335 315L1380 260L1430 345Z" fill="#121b43" stroke="#6279e8" stroke-opacity=".8" stroke-width="2"/>
+<g fill="#00dfff" opacity=".8"><circle cx="1190" cy="260" r="4"/><circle cx="1280" cy="205" r="5"/><circle cx="1380" cy="260" r="4"/></g>
+<g transform="translate(170 145)" filter="url(#glow)">
+ <path d="M20 95Q170 -5 320 95Q170 195 20 95Z" fill="none" stroke="url(#neon)" stroke-width="8"/>
+ <path d="M135 40L175 40L175 145L135 145Z" fill="#08dff5"/><path d="M185 40L225 40L225 145L185 145Z" fill="#a94cff"/>
+ <path d="M135 40L175 40L175 75L135 75Z" fill="#8efaff"/><path d="M185 110L225 110L225 145L185 145Z" fill="#e1a3ff"/>
+</g>
+<text x="610" y="235" fill="#f4f6ff" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" letter-spacing="8">HALFFLUXARTS</text>
+<rect x="615" y="267" width="690" height="3" fill="url(#neon)"/>
+<text x="620" y="320" fill="#b9c5ff" font-family="Arial, Helvetica, sans-serif" font-size="25" letter-spacing="9">INDEPENDENT CREATIVE STUDIO</text>
+<text x="620" y="385" fill="url(#neon)" font-family="Arial, Helvetica, sans-serif" font-size="22" letter-spacing="8">CREATE  •  DEVELOP  •  INSPIRE</text>
+<g fill="#dbe7ff" opacity=".65"><circle cx="80" cy="70" r="2"/><circle cx="520" cy="410" r="2"/><circle cx="950" cy="80" r="2"/><circle cx="1510" cy="420" r="2"/><circle cx="870" cy="150" r="1.5"/><circle cx="1050" cy="440" r="1.5"/></g>
+<rect x="12" y="12" width="1576" height="476" rx="18" fill="none" stroke="url(#neon)" stroke-opacity=".55" stroke-width="2"/>
+</svg>
